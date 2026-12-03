@@ -8,7 +8,7 @@
 </div>
 
 -------------
-More (Content) Planed Updates (if I Continue to Update the game):
+More (Content) Planed Updates (if i return to update this):
 --------
 **Update 1**:
 - The Sacrifice Upgrade Tree (#7 -> #12)
